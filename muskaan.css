@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  background: #1e1e1e;
+  color: #00ff9f;
+  font-family: monospace;
+  text-align: center;
+}
+
+.name {
+  color: #ff4d6d;
+  font-size: 45px;
+  margin-top: 30px;
+  text-shadow: 0 0 15px #ff4d6d;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+#output {
+  padding: 20px;
+  font-size: 18px;
+  white-space: pre-wrap;
+}
